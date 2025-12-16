@@ -1,0 +1,310 @@
+:root {
+    --coffee-dark: #2c1810;
+    --coffee-medium: #4b3621;
+    --coffee-light: #8b5a2b;
+    --coffee-gold: #d4a017;
+    --cream: #f5f5dc;
+    --white: #ffffff;
+    --text-main: #333333;
+    --text-light: #666666;
+    --success: #2e8b57;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-main);
+    background-color: var(--white);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > *:not(footer) {
+    flex-shrink: 0;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Playfair Display', serif;
+    /* Elegant font for headers */
+    color: var(--coffee-dark);
+}
+
+.text-gold {
+    color: var(--coffee-gold);
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: rgba(44, 24, 16, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--coffee-gold) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--cream) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.nav-link:hover {
+    color: var(--coffee-gold) !important;
+}
+
+.btn-login {
+    border: 1px solid var(--coffee-gold);
+    color: var(--coffee-gold) !important;
+    padding: 8px 20px;
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.btn-login:hover {
+    background-color: var(--coffee-gold);
+    color: var(--coffee-dark) !important;
+}
+
+/* Navbar Dropdown */
+.navbar .dropdown-menu {
+    background-color: var(--coffee-dark);
+    border: 1px solid var(--coffee-gold);
+    margin-top: 10px;
+}
+
+.navbar .dropdown-item {
+    color: var(--cream);
+    transition: all 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: var(--coffee-medium);
+    color: var(--coffee-gold);
+}
+
+.navbar .dropdown-divider {
+    border-color: var(--coffee-medium);
+}
+
+/* Navbar Badges */
+.navbar .badge {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: var(--white);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+    animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+.btn-hero {
+    background-color: var(--coffee-gold);
+    color: var(--coffee-dark);
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeInUp 1s ease-out 0.6s backwards;
+}
+
+.btn-hero:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(212, 160, 23, 0.4);
+    color: var(--coffee-dark);
+}
+
+/* Features Section */
+.features-section {
+    padding: 80px 0;
+    background-color: var(--cream);
+}
+
+.feature-card {
+    text-align: center;
+    padding: 40px 20px;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--coffee-medium);
+    margin-bottom: 20px;
+}
+
+/* Product Cards */
+.product-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    background: var(--white);
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.product-img-wrapper {
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.1);
+}
+
+.product-price {
+    color: var(--coffee-light);
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: var(--coffee-dark);
+    color: var(--cream);
+    padding: 60px 0 20px;
+    margin-top: auto;
+}
+
+.footer-title {
+    color: var(--coffee-gold);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--coffee-gold);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Menu Page Specifics */
+.menu-header {
+    background: linear-gradient(rgba(44, 24, 16, 0.8), rgba(44, 24, 16, 0.8)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0 80px;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 50px;
+}
+
+.menu-header h1,
+.menu-header p {
+    color: var(--white) !important;
+}
+
+.category-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.btn-filter {
+    background: transparent;
+    border: 2px solid var(--coffee-medium);
+    color: var(--coffee-medium);
+    padding: 8px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+    background: var(--coffee-medium);
+    color: var(--white);
+}
+
+.menu-item-desc {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

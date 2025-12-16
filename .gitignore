@@ -1,0 +1,64 @@
+# ==================================
+# .gitignore para Proyecto Cafetería
+# ==================================
+
+# Archivos de configuración sensibles
+conexion.php
+app/config/database.php
+.env
+
+# Archivos de sesión y cache
+storage/sessions/*
+storage/cache/*
+storage/logs/*
+!storage/.gitkeep
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos de editor
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# Node modules (si usas npm)
+node_modules/
+package-lock.json
+
+# Composer (si usas composer)
+vendor/
+composer.lock
+
+# Uploads y archivos generados
+uploads/*
+!uploads/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Backups de base de datos
+*.sql.backup
+backup_*.sql
+dump_*.sql
+
+# PHPMyAdmin
+phpmyadmin/
+pma/
+
+# Sistema operativo
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Archivos de testing
+phpunit.xml
+.phpunit.result.cache
+tests/_output/*

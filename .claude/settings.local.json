@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql:*)",
+      "Bash(find:*)",
+      "Bash(dir /B \"c:\\xampp\\htdocs\\cafeteria\")",
+      "Bash(dir /B \"c:\\xampp\\mysql\\bin\")",
+      "Bash(\"c:\\xampp\\mysql\\bin\\mysql.exe\" -u root -e \"USE cafeteria_db; SHOW TABLES;\")",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

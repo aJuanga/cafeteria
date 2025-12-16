@@ -1,0 +1,184 @@
+body {
+    background-color: #f0f2f5;
+    padding-bottom: 70px;
+    /* Space for bottom nav */
+}
+
+/* Premium Card Styles */
+.mesa-card {
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.mesa-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent 0%, rgba(255, 255, 255, 0.1) 100%);
+}
+
+.mesa-libre {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.mesa-ocupada {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3);
+}
+
+.mesa-reservada {
+    background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+    color: #333;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+}
+
+.mesa-en_limpieza {
+    background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(108, 117, 125, 0.3);
+}
+
+.mesa-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.mesa-number {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.mesa-info {
+    font-size: 0.9rem;
+    text-align: center;
+    z-index: 1;
+}
+
+.tiempo-ocupacion {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    font-family: 'Courier New', monospace;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.estado-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Map View Styles */
+.plano-local {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    min-height: 600px;
+    position: relative;
+    border: 2px dashed #dee2e6;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.mesa-plano {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: move;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    font-size: 0.8rem;
+}
+
+.mesa-plano:hover {
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+.mesa-plano-rect {
+    border-radius: 10px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.nav-item-mobile {
+    text-align: center;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.75rem;
+    flex: 1;
+}
+
+.nav-item-mobile i {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.nav-item-mobile.active {
+    color: #4b3621;
+    font-weight: bold;
+}
+
+/* Statistics Cards */
+.estadisticas-card {
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 1rem;
+}
+
+.estadisticas-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mesa-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}

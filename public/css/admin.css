@@ -1,0 +1,79 @@
+:root {
+    --coffee-dark: #4b3621;
+    --coffee-medium: #6f4e37;
+    --coffee-light: #a0785a;
+    --beige: #f5f5dc;
+    --green-accent: #2e8b57;
+    --text-dark: #333;
+    --white: #ffffff;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: var(--coffee-dark) !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: var(--beige) !important;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.8) !important;
+}
+
+.nav-link:hover {
+    color: var(--white) !important;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--white);
+    border-bottom: 1px solid #eee;
+    font-weight: bold;
+    color: var(--coffee-dark);
+}
+
+.btn-primary {
+    background-color: var(--coffee-medium);
+    border-color: var(--coffee-medium);
+}
+
+.btn-primary:hover {
+    background-color: var(--coffee-dark);
+    border-color: var(--coffee-dark);
+}
+
+.sidebar {
+    background-color: var(--white);
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 10px 20px;
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.sidebar-link:hover, .sidebar-link.active {
+    background-color: var(--beige);
+    color: var(--coffee-dark);
+    font-weight: bold;
+}
