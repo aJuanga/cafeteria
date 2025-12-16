@@ -6,6 +6,7 @@
 conexion.php
 app/config/database.php
 .env
+CREDENCIALES_ACCESO.md
 
 # Archivos de sesión y cache
 storage/sessions/*
